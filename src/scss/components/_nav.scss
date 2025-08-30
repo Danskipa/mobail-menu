@@ -1,0 +1,12 @@
+.nav_list {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 50px;
+}
+
+@media (min-width: 768px) {
+  .nav_list {
+    flex-direction: row;
+  }
+}
