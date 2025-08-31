@@ -61,27 +61,16 @@ body {
 .header__container {
   display: flex;
   align-items: center;
+  justify-content: space-between;
 }
 
-.nav_list {
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  gap: 50px;
-}
-
-@media (min-width: 768px) {
-  .nav_list {
-    flex-direction: row;
-  }
-}
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .mobile-menu__wrapp {
-    background-color: rgb(208, 159, 255);
+    background-color: rgb(207, 170, 241);
     position: fixed;
     inset: 0;
     padding: 20px;
-    transform: translateX(100%);
+    transform: translateX(-100%);
     transition: transform 1s linear;
   }
   .mobile-menu__check:checked ~ .mobile-menu__wrapp {
@@ -89,10 +78,81 @@ body {
   }
 }
 @media (min-width: 768px) {
-  .mobile-menu_label {
+  .mobile-menu__label {
     display: none;
   }
-  .mobile-menu_check {
+  .mobile-menu__check {
     display: none;
+  }
+}
+.menu-toggle {
+  position: relative;
+  z-index: 9;
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
+.menu-check {
+  display: none;
+}
+
+.menu-toggle::before,
+.menu-toggle::after {
+  content: "";
+}
+
+.menu-toggle::before,
+.menu-toggle__line,
+.menu-toggle::after {
+  width: 100%;
+  height: 2px;
+  background-color: #030303;
+  position: absolute;
+  left: 0;
+  transition: 1s linear;
+  transition-property: top, transform;
+}
+
+.menu-toggle::before {
+  top: 0;
+}
+
+.menu-toggle__line {
+  top: calc(50% - 1px);
+}
+
+.menu-toggle::after {
+  top: calc(100% - 2px);
+}
+
+.menu-check:checked ~ .menu-toggle::before {
+  top: calc(50% - 1px);
+  transform: rotate(-225deg);
+}
+.menu-check:checked ~ .menu-toggle .menu-toggle__line {
+  transform-origin: left;
+  transform: scaleX(0);
+}
+.menu-check:checked ~ .menu-toggle::after {
+  top: calc(50% - 1px);
+  transform: rotate(225deg);
+}
+
+@media (min-width: 768px) {
+  .menu-toggle {
+    display: none;
+  }
+}
+.nav__list {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 50px;
+}
+
+@media (min-width: 768px) {
+  .nav__list {
+    flex-direction: row;
   }
 }

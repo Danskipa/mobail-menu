@@ -1,4 +1,4 @@
-.nav_list {
+.nav__list {
   display: flex;
   align-items: center;
   flex-direction: column;
@@ -6,7 +6,7 @@
 }
 
 @media (min-width: 768px) {
-  .nav_list {
+  .nav__list {
     flex-direction: row;
   }
 }

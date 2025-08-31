@@ -3,24 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>WEB</title>
     <link rel="stylesheet" href="./src/css/main.css" />
   </head>
   <body>
     <header class="header">
       <div class="container header__container">
-        <nav class="nav">
-          <a href="#" class="logo">LOGO</a>
-          <div class="mobile-menu">
-            <label class="mobile-menu__label menu-toggle" for="toggle-menu"
-              >Menu</label
-            >
-            <input
-              class="mobile-menu__check"
-              type="checkbox"
-              id="toggle-menu"
-            />
-            <div class="mobile-menu__wrapp">
+        <a href="#" class="logo">LOGO</a>
+        <div class="mobile-menu">
+          <input
+            class="mobile-menu__check menu-check"
+            type="checkbox"
+            id="toggle-menu"
+          />
+          <label class="mobile-menu__label menu-toggle" for="toggle-menu"
+            ><span class="menu-toggle__line"></span>
+          </label>
+          <div class="mobile-menu__wrapp">
+            <nav class="nav">
               <ul class="nav__list">
                 <li class="nav__item">
                   <a href="#" class="nav__link">Home</a>
@@ -32,9 +32,9 @@
                   <a href="#" class="nav__link">Blog</a>
                 </li>
               </ul>
-            </div>
+            </nav>
           </div>
-        </nav>
+        </div>
       </div>
     </header>
   </body>
